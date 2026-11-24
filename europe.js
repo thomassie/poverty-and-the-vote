@@ -122,7 +122,7 @@
 </div>
 
 <section class="foot glossary wrap" id="edv-glossary" aria-labelledby="edv-h-glossary">
-  <h2 id="edv-h-glossary">Terms used here</h2>
+  <h2 id="edv-h-glossary">Terms used here<svg class="title-dot" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="5"/></svg></h2>
   <dl>
     <dt>Poverty risk</dt>
     <dd>Short for &ldquo;at risk of poverty or social exclusion&rdquo;, the EU&rsquo;s headline measure of poverty (Eurostat, AROPE). A person counts if at least one of three things applies, and is counted once even if several do:
@@ -152,7 +152,7 @@
 </section>
 
 <section class="foot wrap" aria-label="How this is counted">
-  <h2>How this is counted</h2>
+  <h2>How this is counted<svg class="title-dot" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="5"/></svg></h2>
   <div>
     <ul>
       <li>Regions are the NUTS&nbsp;2 regions of 2024. Results come by municipality and are added up by region through Eurostat&rsquo;s list of which municipality lies in which region; where a municipality could not be matched, through its district (NUTS&nbsp;3). Votes from abroad belong to no region.</li>
